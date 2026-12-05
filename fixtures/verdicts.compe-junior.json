@@ -1,0 +1,93 @@
+{
+  "verdicts": [
+    {
+      "launchId": "hn-50766754",
+      "verdict": "worth_it",
+      "stepId": "s2",
+      "reason": "Its in-browser speech to text turns a Panopto recording into a transcript on your laptop, even on flaky lecture-hall Wi-Fi. That replaces rewatching the lecture to take notes.",
+      "setupSteps": [
+        "Download the lecture video from Panopto.",
+        "Open offlaneai.com in Chrome and choose the speech to text tool.",
+        "Drop in the video and let the model download once.",
+        "Paste the transcript into Notion and ask ChatGPT for headed notes."
+      ]
+    },
+    {
+      "launchId": "hn-50713581",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "It polishes long text that coding agents draft, and your lab code is short C and Verilog with Copilot inline.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50715415",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "An AI gateway is for teams routing traffic across many model providers. You use one assistant inside your editor.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50701582",
+      "verdict": "maybe",
+      "stepId": "s3",
+      "reason": "Dictating a rough first draft of a lab report could beat typing it. Try it only if you already draft on your phone.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50684551",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "A local browser agent needs a capable GPU and setup time, and none of your steps involve repetitive browsing.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50699367",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "Managing several sandboxed coding agents pays off on large codebases. Your lab assignments are small programs.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50680411",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "It lets you message a running agent from your phone, and you do not run long agent jobs.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50701867",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "It trims Claude Code token use, and you do not use Claude Code.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50690687",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "Flat-fee inference helps heavy API users. You use ChatGPT and Copilot through their apps.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50699148",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "Book summaries do not touch any step of your coursework.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50733032",
+      "verdict": "maybe",
+      "stepId": "s4",
+      "reason": "Its agent workflows could turn past papers into a study plan. Hype risk is high, so test it on one exam first.",
+      "setupSteps": null
+    },
+    {
+      "launchId": "hn-50760200",
+      "verdict": "skip",
+      "stepId": null,
+      "reason": "Another AI coding workspace; Copilot in VS Code already covers your lab coding.",
+      "setupSteps": null
+    }
+  ]
+}

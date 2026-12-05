@@ -1,0 +1,15 @@
+{
+  "role": "CompE junior, UMD",
+  "tools": ["VS Code", "GitHub Copilot", "ChatGPT", "Notion", "Panopto", "Overleaf"],
+  "steps": [
+    { "id": "s1", "label": "Write and debug C and Verilog for lab assignments", "toolsUsed": ["VS Code", "GitHub Copilot"] },
+    { "id": "s2", "label": "Turn lecture recordings into study notes", "toolsUsed": ["Panopto", "Notion", "ChatGPT"] },
+    { "id": "s3", "label": "Write lab reports", "toolsUsed": ["Overleaf", "ChatGPT"] },
+    { "id": "s4", "label": "Study for exams from past papers", "toolsUsed": ["Notion", "ChatGPT"] }
+  ],
+  "painPoints": [
+    "Rewatching hour-long lecture recordings to find one derivation",
+    "Lab reports take longer than the lab itself",
+    "Campus Wi-Fi drops in lecture halls"
+  ]
+}

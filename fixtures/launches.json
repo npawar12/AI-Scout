@@ -1,0 +1,377 @@
+{
+  "snapshotAt": "2026-12-05T15:00:00.000Z",
+  "launches": [
+    {
+      "id": "hn-50713581",
+      "source": "hn",
+      "name": "draftmux",
+      "tagline": "A GUI for polishing the text your coding agent writes",
+      "description": "A desktop GUI for reviewing and rewriting the text a coding agent drafts before you use it.",
+      "url": "https://draftmux.raine.dev/",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50713581",
+      "launchedAt": "2026-12-01T11:29:50.000Z",
+      "points": 235,
+      "hype": {
+        "level": "low",
+        "oneLine": "Busy HN thread and a working product page; no red flags found.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The Show HN thread drew over 100 comments within a few days.",
+            "url": "https://news.ycombinator.com/item?id=50713581",
+            "sentiment": "positive"
+          },
+          {
+            "check": "product",
+            "claim": "The product page shows a downloadable app rather than a waitlist.",
+            "url": "https://draftmux.raine.dev/",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50715415",
+      "source": "hn",
+      "name": "GoModel",
+      "tagline": "An open-source AI gateway, a LiteLLM alternative",
+      "description": "Routes all LLM traffic through one OpenAI- or Anthropic-compatible endpoint, with spend tracking, budgets, rate limits, guardrails and an MCP proxy.",
+      "url": "https://gomodel.enterpilot.io/",
+      "docsUrl": "https://gomodel.enterpilot.io/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50715415",
+      "launchedAt": "2026-12-01T14:24:52.000Z",
+      "points": 68,
+      "hype": {
+        "level": "low",
+        "oneLine": "Open source with a second launch on HN; usage numbers come from the maker.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread discusses migrating from LiteLLM, with 38 comments.",
+            "url": "https://news.ycombinator.com/item?id=50715415",
+            "sentiment": "positive"
+          },
+          {
+            "check": "product",
+            "claim": "The maker reports 145K+ Docker pulls and 45+ contributors since April 2026.",
+            "url": "https://gomodel.enterpilot.io/",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50766754",
+      "source": "hn",
+      "name": "Offlane AI",
+      "tagline": "AI tools that run in the browser via WebGPU, with no uploads",
+      "description": "Fifty free in-browser tools for photos, video, audio and PDF, including speech to text, subtitles and background removal. Models download once and then run offline on your device.",
+      "url": "https://offlaneai.com/",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50766754",
+      "launchedAt": "2026-12-04T20:58:12.000Z",
+      "points": 34,
+      "hype": {
+        "level": "medium",
+        "oneLine": "Useful idea that overlaps many existing browser tools; little hands-on feedback yet.",
+        "flags": ["duplicates_existing"],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread is small, with 18 comments so far.",
+            "url": "https://news.ycombinator.com/item?id=50766754",
+            "sentiment": "neutral"
+          },
+          {
+            "check": "product",
+            "claim": "The product page says files never leave the device and no account is needed.",
+            "url": "https://offlaneai.com/",
+            "sentiment": "positive"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50701582",
+      "source": "hn",
+      "name": "Dictate",
+      "tagline": "An iPhone dictation keyboard that cleans up text on-device",
+      "description": "An open-source iOS keyboard that transcribes speech and tidies the result into clean text without sending audio to a server.",
+      "url": "https://github.com/satviksinha/dictate",
+      "docsUrl": "https://github.com/satviksinha/dictate",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50701582",
+      "launchedAt": "2026-11-30T16:04:30.000Z",
+      "points": 33,
+      "hype": {
+        "level": "low",
+        "oneLine": "Open source and modest in its claims.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "substance",
+            "claim": "The source code is public on GitHub.",
+            "url": "https://github.com/satviksinha/dictate",
+            "sentiment": "positive"
+          },
+          {
+            "check": "community",
+            "claim": "The HN thread has 16 comments.",
+            "url": "https://news.ycombinator.com/item?id=50701582",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50684551",
+      "source": "hn",
+      "name": "WebBrain",
+      "tagline": "Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "description": "A browser agent that reads and acts on web pages using a model running on your own machine through Ollama or llama.cpp.",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "docsUrl": "https://github.com/webbrain-one/webbrain",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50684551",
+      "launchedAt": "2026-11-29T02:52:45.000Z",
+      "points": 32,
+      "hype": {
+        "level": "medium",
+        "oneLine": "Open source, but few people report using it yet.",
+        "flags": ["no_hands_on_users"],
+        "evidence": [
+          {
+            "check": "substance",
+            "claim": "The source code is public on GitHub.",
+            "url": "https://github.com/webbrain-one/webbrain",
+            "sentiment": "positive"
+          },
+          {
+            "check": "community",
+            "claim": "The HN thread has 13 comments and few first-hand reports.",
+            "url": "https://news.ycombinator.com/item?id=50684551",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50699367",
+      "source": "hn",
+      "name": "Symphony",
+      "tagline": "Sandboxed coding agents you manage like tickets",
+      "description": "Run several coding agents in isolated sandboxes and track each agent's task like a ticket.",
+      "url": "https://symphony.stavros.io",
+      "docsUrl": "https://symphony.stavros.io",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50699367",
+      "launchedAt": "2026-11-30T13:12:59.000Z",
+      "points": 44,
+      "hype": {
+        "level": "low",
+        "oneLine": "Working product with an engaged HN thread.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread has 21 comments, mostly about workflow.",
+            "url": "https://news.ycombinator.com/item?id=50699367",
+            "sentiment": "positive"
+          },
+          {
+            "check": "product",
+            "claim": "The product page documents setup rather than a waitlist.",
+            "url": "https://symphony.stavros.io",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50680411",
+      "source": "hn",
+      "name": "Pippin",
+      "tagline": "Message your agents from any device",
+      "description": "Create a room, paste its protocol message to your agent, then scan a QR code to chat with that agent from your phone. Free, no account, end-to-end encrypted.",
+      "url": "https://pippin.chat",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50680411",
+      "launchedAt": "2026-11-28T18:17:58.000Z",
+      "points": 53,
+      "hype": {
+        "level": "medium",
+        "oneLine": "Simple and free, but how the encryption works is not documented.",
+        "flags": ["privacy_unclear"],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread has 33 comments with questions about security.",
+            "url": "https://news.ycombinator.com/item?id=50680411",
+            "sentiment": "neutral"
+          },
+          {
+            "check": "product",
+            "claim": "The product page claims end-to-end encryption without describing key handling.",
+            "url": "https://pippin.chat",
+            "sentiment": "negative"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50701867",
+      "source": "hn",
+      "name": "Fewer",
+      "tagline": "Cut 86% of Claude Code tokens with the same answers",
+      "description": "An open-source tool that says it cuts Claude Code token use by 86% without changing answers.",
+      "url": "https://github.com/hazemdawahi/fewer",
+      "docsUrl": "https://github.com/hazemdawahi/fewer",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50701867",
+      "launchedAt": "2026-11-30T16:23:46.000Z",
+      "points": 12,
+      "hype": {
+        "level": "unknown",
+        "oneLine": "Not enough evidence yet.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "substance",
+            "claim": "The source code is public on GitHub.",
+            "url": "https://github.com/hazemdawahi/fewer",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50690687",
+      "source": "hn",
+      "name": "Wideband",
+      "tagline": "Flat fee inference limited by speed, not tokens",
+      "description": "Inference on open models for a flat fee; heavy use is limited by tokens per second instead of a per-token bill.",
+      "url": "https://wideband.dev/",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50690687",
+      "launchedAt": "2026-11-29T18:35:17.000Z",
+      "points": 29,
+      "hype": {
+        "level": "low",
+        "oneLine": "The maker is upfront about trade-offs; the HN thread is active.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread has 43 comments debating flat-fee pricing.",
+            "url": "https://news.ycombinator.com/item?id=50690687",
+            "sentiment": "neutral"
+          },
+          {
+            "check": "product",
+            "claim": "The launch post says it is not meant to replace frontier model subscriptions.",
+            "url": "https://news.ycombinator.com/item?id=50690687",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    },
+    {
+      "id": "hn-50699148",
+      "source": "hn",
+      "name": "OpenDB Books",
+      "tagline": "15,000 HN-recommended books, 100 AI insights per book",
+      "description": "A catalogue of books recommended in Hacker News comments, each with 100 AI-generated insights.",
+      "url": "https://books.opendb.app/",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50699148",
+      "launchedAt": "2026-11-30T12:53:12.000Z",
+      "points": 29,
+      "hype": {
+        "level": "high",
+        "oneLine": "Wrapper risk: the insights are generated summaries a plain chatbot prompt can reproduce.",
+        "flags": ["wrapper_risk", "duplicates_existing"],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread has 18 comments, several asking how the insights are checked.",
+            "url": "https://news.ycombinator.com/item?id=50699148",
+            "sentiment": "negative"
+          },
+          {
+            "check": "product",
+            "claim": "Each book page lists generated insights with no sources shown.",
+            "url": "https://books.opendb.app/",
+            "sentiment": "negative"
+          }
+        ],
+        "diyPrompt": "List the 10 most useful ideas from <book title> by <author>, one sentence each, and name the chapter each idea comes from."
+      }
+    },
+    {
+      "id": "hn-50733032",
+      "source": "hn",
+      "name": "Pump Up",
+      "tagline": "Build agentic workflows to grow your startup",
+      "description": "Agent workflows for operators at early-stage companies, built from the founders' playbooks for product, analytics, sales and marketing.",
+      "url": "https://pumpup.com",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50733032",
+      "launchedAt": "2026-12-02T18:12:40.000Z",
+      "points": 19,
+      "hype": {
+        "level": "high",
+        "oneLine": "Wrapper risk: the workflows resemble prompt chains a general chat agent can run.",
+        "flags": ["wrapper_risk", "duplicates_existing"],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread has 19 comments comparing it with existing agent builders.",
+            "url": "https://news.ycombinator.com/item?id=50733032",
+            "sentiment": "negative"
+          },
+          {
+            "check": "product",
+            "claim": "The founders say they built it after chat agents left results buried in long threads.",
+            "url": "https://news.ycombinator.com/item?id=50733032",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": "Act as a growth analyst. Here is last week's signup and usage data: <paste>. List the three biggest drop-off points and one experiment to try for each."
+      }
+    },
+    {
+      "id": "hn-50760200",
+      "source": "hn",
+      "name": "Turaen",
+      "tagline": "Local-first AI coding workspace for Windows",
+      "description": "A Windows desktop workspace for coding with AI models that keeps projects and data on your machine.",
+      "url": "https://turaen.com/",
+      "docsUrl": null,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50760200",
+      "launchedAt": "2026-12-04T13:05:47.000Z",
+      "points": 17,
+      "hype": {
+        "level": "unknown",
+        "oneLine": "Not enough evidence yet.",
+        "flags": [],
+        "evidence": [
+          {
+            "check": "community",
+            "claim": "The HN thread has 3 comments so far.",
+            "url": "https://news.ycombinator.com/item?id=50760200",
+            "sentiment": "neutral"
+          }
+        ],
+        "diyPrompt": null
+      }
+    }
+  ]
+}

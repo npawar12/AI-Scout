@@ -1,0 +1,15 @@
+{
+  "role": "CS senior, UMD, job-hunting",
+  "tools": ["VS Code", "Cursor", "ChatGPT", "LeetCode", "Google Docs", "Notion"],
+  "steps": [
+    { "id": "s1", "label": "Practise LeetCode problems for interviews", "toolsUsed": ["LeetCode", "ChatGPT"] },
+    { "id": "s2", "label": "Tailor resume and cover letter for each application", "toolsUsed": ["Google Docs", "ChatGPT"] },
+    { "id": "s3", "label": "Track applications and follow-ups", "toolsUsed": ["Notion"] },
+    { "id": "s4", "label": "Build portfolio side projects", "toolsUsed": ["VS Code", "Cursor"] }
+  ],
+  "painPoints": [
+    "Rewriting the same cover letter for every posting",
+    "Losing track of which companies replied",
+    "Side projects stall during interview season"
+  ]
+}
