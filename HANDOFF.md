@@ -34,6 +34,24 @@ SPEC.md is frozen, so this addition lives here: **`app/layout.tsx` is frozen as 
 - OpenAI API budget: **$25 hard limit, alert at $15.** Keep live calls minimal and reuse cached results (`data/launches.json`, `data/verdicts.<id>.json`).
 - A adds `OPENAI_API_KEY` to `.env.local` around checkpoint 2. Until then, build everything in mock mode and don't block on the key.
 
+## Group 4: OpenAI facts (checked 5 Dec against developers.openai.com docs and the installed SDK, openai 7.71.0). Awaiting A's check.
+
+| Item | Value | Source |
+| --- | --- | --- |
+| Flagship model | `gpt-6.2-astra`: $8 in / $40 out per 1M tokens | Models + Pricing pages |
+| Balanced model | `gpt-6.2-sol`: $2 / $10 | same |
+| Cost-sensitive model | `gpt-6-luna`: $0.10 / $0.50 | same |
+| Proposed `MODEL` | **`gpt-6.2-sol`** (pending A). All three support web search, structured outputs and image input. | |
+| Web search tool | `tools: [{ type: "web_search" }]` (SDK also accepts `"web_search_2025_08_26"`; `web_search_preview` is legacy) | Web search guide + SDK `WebSearchTool` |
+| Web search price | $10 per 1k calls + search content tokens at model rates | Pricing page |
+| Source URLs | `include: ["web_search_call.action.sources"]` gives every URL consulted; `message` content `annotations` of `type: "url_citation"` give `url`, `title`, `start_index`, `end_index` | Web search guide |
+| Structured outputs | `import { zodTextFormat } from "openai/helpers/zod"`; `client.responses.parse({ model, input, text: { format: zodTextFormat(Schema, "name") } })` then `response.output_parsed` | Structured outputs guide + SDK `helpers/zod` |
+| Image input | content item `{ type: "input_image", image_url: "data:image/png;base64,...", detail: "auto" }` | SDK `ResponseInputImage` (docs page not fetched) |
+| Reasoning effort | astra/sol: `low` to `max`; terra/luna also allow `none` | Models page |
+| Web search + json_schema in one call | Not documented either way; SPEC already uses two calls, so it doesn't matter | |
+
+**Cost estimate with `gpt-6.2-sol`** (rough): a verdict call (profile + 20 launches, about 8k in / 3k out) is about $0.05. A profile call is under $0.01. A snapshot (20 launches × one web-search call + one structuring call) is about $1. So $25 covers 1-2 snapshots, about 50 tuning runs and testers with room to spare. `gpt-6.2-astra` is about 4x the cost.
+
 ## Needs API key
 
 Work that truly needs the key; do it after A adds it, in this order:
