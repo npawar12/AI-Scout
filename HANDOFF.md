@@ -66,6 +66,11 @@ SPEC.md is frozen, so this addition lives here: **`app/layout.tsx` is frozen as 
   - Codex, used when Claude fails or `REVIEWER=codex`: `codex exec --sandbox read-only --ephemeral --output-last-message <file> [-i shot.png ...]`, with the prompt on stdin.
 - **Exit codes:** 0 PASS, 1 FAIL, 2 could not review (treat as an escalation).
 - **Run it as:** `bash scripts/review.sh`
+- **Tested in `scout-api`** with throwaway commits, since reset; nothing was pushed:
+  - A diff touching `app/globals.css` and an unowned file gave a mechanical `FAIL` naming both.
+  - A clean in-lane diff got `PASS` from the Sonnet reviewer in about 8 s.
+  - The Codex path is untested because codex isn't installed.
+- `.gitattributes` keeps `*.sh` at LF, so Git Bash can run it in fresh worktrees.
 
 **Permissions (`.claude/settings.json`, every Claude lane and worktree inherits it):**
 - **Allow:**
@@ -86,7 +91,7 @@ SPEC.md is frozen, so this addition lives here: **`app/layout.tsx` is frozen as 
 
 ## Group 6: worktrees
 
-Created from `origin/main` with SPEC section 10's commands, each with `npm install` (no `.env.local` yet):
+Created from `origin/main` (b9349d0) with SPEC section 10's commands. Dependencies were installed with `npm ci`, which installs exactly from the lockfile. `npm install <args>` is denied by the allowlist. `npm run check` passes in `scout-api`. No `.env.local` yet.
 
 | Worktree | Branch |
 | --- | --- |
